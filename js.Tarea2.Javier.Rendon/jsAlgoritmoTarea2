@@ -1,0 +1,411 @@
+let frase = "la tecnologia avanza";
+
+let total = frase.length;
+
+console.log("la frase tiene " + total + " caracteres");
+
+
+
+
+let titulo = "Programacion avanzada";
+let vocal = "a";
+let contador = 0;
+
+for (let i = 0; i < titulo.length; i++) {
+    if (titulo[i] === vocal) {
+        contador++;
+        console.log("la vocal " + vocal + " se encuentra en la posicion " + i);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+let producto = "Laptop";
+let invertido = "";
+
+for (let i = producto.length - 1; i >= 0; i--){
+   invertido += producto[i]; 
+} 
+
+
+console.log ("El nombre del producto invertido es : " + invertido);
+
+
+
+
+
+
+
+
+
+
+
+let ciudad1 = "Milagro";
+let ciudad2 = "Guayaquil";
+
+int longitud1 = ciudad1.length;
+int longitud2 = ciudad2.length;
+
+if (longitud1 > longitud2) {
+    console.log("la ciudad con el nombre mas largo es: " + ciudad1);
+}  else if (longitud2 > longitud1) {
+    console.log("la ciudad con el nombre mas largo es: " + ciudad2);
+} else { 
+    console.log("ambas ciudades tienen nombres de igual longitud");
+}
+
+
+
+
+
+
+
+let cargo = "director general academico";
+let iniciales = "";
+
+for (let i = 0; i < cargo.length; i++) {
+    if (i === 0 || cargo[i - 1] === " ") {
+        iniciales += cargo[i].toUpperCase();
+    }
+}
+console.log("las iniciales del cargo son: " + iniciales);
+
+
+
+
+
+
+
+
+
+let frases = ["la tecnologia avanza", "innovar para crecer", "calidad garantizada"];
+
+for (let i = 0; i < frases.length; i++) {
+    let totalCaracteres = frases[i].length;
+    console.log("la frase '" + frases[i] + "' tiene " + totalCaracteres + " caracteres");
+}
+
+
+
+
+
+
+
+
+let titulos = ["programacion avanzada", "desarrollo web"];
+let vocalAbuscar = "a";
+for (let i = 0; i < titulos.length; i++) {
+    let contadorVocales = 0;
+    
+     for (let j = 0; j < titulos[i].length; j++) {
+        if (titulos[i] [j] === vocalAbuscar) {
+            contadorVocales++;
+            console.log("la vocal " + vocalAbuscar + " se encuentra en la posicion " + j + " de la frase '" + titulos[i] + "'");
+        }
+     }
+    console.log("la frase '" + titulos[i] + "' tiene " + contadorVocales + " veces  la vocal " + vocalAbuscar);
+}
+
+
+
+
+
+
+let productos = ["Laptop", "Celular", "Tablet"];
+
+for (let i = 0; i < productos.length; i++) {
+    let nombreinvertido = "";
+    for (let j = productos[i].length - 1; j >= 0; j--) {
+        nombreinvertido += productos[i][j];
+}
+ console.log("el nombre del producto invertido es: " + nombreinvertido);
+}
+
+
+
+
+
+
+
+
+
+let ciudades = ["Milagro", "Guayaquil", "Quito"];
+let ciudadMasLarga = "";
+for (let i = 0; i < ciudades.length; i++) {
+    if (ciudades[i].length > ciudadMasLarga.length) {
+        ciudadMasLarga = ciudades[i];
+    }
+}
+console.log("la ciudad con el nombre mas largo es: " + ciudadMasLarga);
+
+
+
+
+
+
+let cargos = ["director general academico", "jefe de laboratorio" , "asistente administrativo"];
+for (let i = 0; i < cargos.length; i++) {
+    let inicialesCargo = "";
+    for (let j = 0; j < cargos[i].length; j++) {
+        if (j === 0 || cargos[i][j - 1] === " ") {
+            inicialesCargo += cargos[i][j].toUpperCase();
+        }
+    }
+    console.log("las iniciales del cargo '" + cargos[i] + "' son: " + inicialesCargo);
+}
+
+
+
+
+
+
+
+
+let n = parseInt(prompt("ingrese numero de calificaciones: "));
+let suma = 0;
+let contador = 0;
+while (contador < n) {
+    let calificacion = parseFloat(prompt("ingrese la calificacion " + (contador + 1) + ": "));
+    if (calificacion >=70) {
+        suma += calificacion;
+        contador++;
+} else {
+        console.log("la calificacion debe ser mayor o igual a 70. intente de nuevo.");
+    }
+}
+let promedio = suma / contador;
+    console.log("el promedio de las calificaciones >=70 es: " + promedio);
+    if (promedio >= 70) {
+        console.log("el estudiante ha aprobado.");
+    } else {
+        console.log("el estudiante ha reprobado.");
+      
+    }
+}
+
+
+
+
+
+
+
+
+let n = parseInt(prompt("ingrese numero de valores: "));
+let contadorNegativos = 0;
+let contador = 0;
+while (contador < n) {
+    let numero = parseFloat(prompt("ingrese el numero " + (contador + 1) + ": "));
+    if (numero < 0) {
+        contadorNegativos++;
+    }
+    contador++;
+}
+console.log("la cantidad de numeros negativos ingresados es: " + contadorNegativos);
+
+
+
+
+
+
+
+
+
+let n = parseInt(prompt("ingrese numero de personas: "));
+let sumamayor = 0;
+let sumamenor = 0;
+let contmayor = 0;
+let contmenor = 0;
+let contador = 0;
+while (contador < n) {
+    let edad = parseInt(prompt("ingrese la edad de la persona" + (contador + 1) + ": "));
+    if (edad >= 18) {
+        sumamayor += edad;
+        contmayor++;
+    } else {
+        sumamenor += edad;
+        contmenor++;
+    }
+    contador++;
+      
+}
+let promediomayor = contmayor > 0 ? sumamayor / contmayor : 0;
+let promediomenor = contmenor > 0 ? sumamenor / contmenor : 0;
+console.log("el promedio de edad de las personas mayores de edad es: " + promediomayor);
+console.log("el promedio de edad de las personas menores de edad es: " + promediomenor);
+
+
+
+
+
+
+
+
+let n = parseInt(prompt("ingrese un numero : "));
+let tablamultiplicar = 1;
+for (let i = 1; i <= 10; i++) {
+    tablamultiplicar = n * i;
+    console.log(n + " x " + i + " = " + tablamultiplicar);
+}
+
+
+
+
+
+let n = parseInt(prompt("ingrese numeros: "));
+let sumpares = 0;
+let sumimpares = 0;
+let contpares = 0;
+let contimpares = 0;
+for (let i = 1; i <= n; i++) {
+    let numero = parseInt(prompt("ingrese el numero" + i + ": "));
+    if (numero % 2 === 0) {
+        sumpares += numero;
+        contpares++;
+    } else {
+        sumimpares += numero;
+        contimpares++;
+    }
+}
+let promediopares = contpares > 0 ? sumpares / contpares : 0;
+let promedioimpares = contimpares > 0 ? sumimpares / contimpares : 0;
+console.log("el promedio de los numeros pares es: " + promediopares);
+console.log("el promedio de los numeros impares es: " + promedioimpares);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let calificaciones = [65,80,90,55,70];
+let suma = 0;
+let contador = 0;
+
+for (let i = 0; i < calificaciones.length; i++) {
+    if (calificaciones[i] >= 70) {
+        suma += calificaciones[i];
+        contador++;
+    }
+}
+let promedio = contador > 0 ? suma / contador : 0;
+console.log("el promedio de las calificaciones >=70 es: " + promedio);
+
+
+
+
+
+
+
+
+
+
+
+
+
+let numeros = [3, -5, 0, 7, -1, -8];
+let contadorNegativos = 0;
+for (let i = 0; i < numeros.length; i++) {
+    if (numeros[i] < 0) {
+        contadorNegativos++;
+    }
+}
+console.log("la cantidad de numeros negativos es: " + contadorNegativos);
+
+
+
+
+
+
+
+
+
+
+
+
+let edades = [17, 20, 35, 15, 18];
+let sumamayor = 0;
+let sumamenor = 0;
+let contmayor = 0;
+let contmenor = 0;
+
+for (let i = 0; i < edades.length; i++) {
+    if (edades[i] >= 18) {
+        sumamayor += edades[i];
+        contmayor++;
+    } else {
+        sumamenor += edades[i];
+        contmenor++;
+    }
+}
+let promediomayor = contmayor > 0 ? sumamayor / contmayor : 0;
+let promediomenor = contmenor > 0 ? sumamenor / contmenor : 0;
+console.log("el promedio de edad de las personas mayores de edad es: " + promediomayor);
+console.log("el promedio de edad de las personas menores de edad es: " + promediomenor);
+
+
+
+
+
+
+
+let numeros = [3,5];
+let tablamultiplicar = 1;
+let tabladel3 = [];
+let tabladel5 = [];
+
+for (let i = 1; i <= 10; i++) {
+    tablamultiplicar = numeros[0] * i;
+    tabladel3.push(tablamultiplicar);
+}
+for (let i = 1; i <= 10; i++) {
+    tablamultiplicar = numeros[1] * i;
+    tabladel5.push(tablamultiplicar);
+}
+console.log("tabla de multiplicar de " + numeros[0] + ": " + tabladel3);
+console.log("tabla de multiplicar de " + numeros[1] + ": " + tabladel5);
+
+
+
+
+
+
+
+
+
+
+
+
+let numeros = [2, 5 ,8 , 9 , 4, 7];
+let sumpares = 0;
+let sumimpares = 0;
+let contpares = 0;
+let contimpares = 0;
+
+for (let i = 0; i < numeros.length; i++) {
+    if (numeros[i] % 2 === 0) {
+        sumpares += numeros[i];
+        contpares++;
+    } else {
+        sumimpares += numeros[i];
+        contimpares++;
+    }
+}
+let promediopares = contpares > 0 ? sumpares /contpares : 0;
+let promedioimpares = contimpares > 0 ? sumimpares / contimpares : 0;
+console.log("el promedio de los numeros pares es: " + promediopares);
+console.log("el promedio de los numeros impares es: " + promedioimpares);
